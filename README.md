@@ -14,7 +14,7 @@
 - version.json
 - changelog.md
 - /src/module.prop
-2. Draft a new release
+2. Releases-Draft a new release
 3. 只创建tag即可，tag 必须为 8 位日期（YYYYMMDD）
 
 ## 快速开始
