@@ -114,8 +114,8 @@ statistics:
   ignored_enabled: false
 filters:
   - enabled: true
-    url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-    name: AWAvenue
+    url: https://raw.githubusercontent.com/asdf324lakj/AGH-Rule/main/rule/all.txt
+    name: all
     id: 1732747955
 whitelist_filters: []
 user_rules:
