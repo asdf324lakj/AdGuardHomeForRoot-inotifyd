@@ -7,6 +7,14 @@
 - versionCode 与 schema_version 同步
 - author 为 更新日期
 
+## 手动更新方法
+1. 修改：
+- version.json
+- changelog.md
+- /src/module.prop
+2. Draft a new release
+
+
 ## 简介
 
 - 本模块是一个在安卓设备上运行 [AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) 的模块，提供了一个本地 DNS 服务器，能够屏蔽广告、恶意软件和跟踪器。
