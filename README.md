@@ -1,6 +1,8 @@
 # AdGuardHomeForRoot-inotifyd
 
 [原项目地址](https://github.com/twoone-3/AdGuardHomeForRoot) 
+
+
 [English](README_en.md) | 简体中文
 
 - version 与 AdGuardHome1.0. 同步
