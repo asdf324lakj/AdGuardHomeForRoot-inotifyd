@@ -1,6 +1,6 @@
 {
-  "versionCode": 57,
-  "version": "20261205",
+  "versionCode": 34,
+  "version": "1.0.2",
   "zipUrl": "https://github.com/asdf324lakj/AdGuardHomeForRoot-inotifyd/releases/latest/download/AdGuardHomeForRoot_arm64.zip",
   "changelog": "https://raw.githubusercontent.com/asdf324lakj/AdGuardHomeForRoot-inotifyd/inotifyd/changelog.md"
 }
