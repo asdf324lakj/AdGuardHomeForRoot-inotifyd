@@ -15,7 +15,7 @@
 - changelog.md
 - /src/module.prop
 2. Draft a new release
-3. action
+3. 只创建tag即可，tag 必须为 8 位日期（YYYYMMDD）
 
 ## 快速开始
 
@@ -24,3 +24,4 @@
 3. 在 root 管理器中安装模块，重启设备
 4. 若看到模块运行成功的提示，则可以访问 <http://127.0.0.1:3000> 进入 AdGuardHome 后台，默认用户密码 root/root
 5. 若需高级使用教程和常见问题解答，请访问 **[文档与教程](docs/index.md)**。
+tag 必须为 8 位日期（YYYYMMDD）
