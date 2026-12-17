@@ -5,7 +5,7 @@
 
 [English](README_en.md) | 简体中文
 
-- version 与 AdGuardHome1.0. 同步
+- version 与 AdGuardHome版本 同步
 - versionCode 与 schema_version 同步
 - author 为 更新日期
 
